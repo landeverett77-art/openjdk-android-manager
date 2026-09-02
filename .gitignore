@@ -1,0 +1,22 @@
+# Build files
+*.apk
+*.aab
+/build/
+*.class
+*.jar
+
+# Gradle
+.gradle/
+gradle.properties
+local.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
