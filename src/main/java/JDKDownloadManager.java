@@ -40,7 +40,7 @@ public class JDKDownloadManager {
                     downloadedBytes += bytesRead;
 
                     if (listener != null) {
-                        int progress = (int) ((downloadedBytes * 100) / totalBytes);
+                        int progress = totalBytes > 0 ? (int) Math.min(100L, (downloadedBytes * 100L) / totalBytes) : 0;
                         listener.onProgress(progress, downloadedBytes, totalBytes);
                     }
                 }

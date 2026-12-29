@@ -32,7 +32,7 @@ public class MainActivity extends Activity {
 
     private void downloadAndInstallJDK() {
         String platform = android.os.Build.DEVICE.contains("arm") ? "linux" : "linux";
-        String architecture = android.os.Build.SUPPORTED_ABI[0].contains("arm64") ? "aarch64" : "x64";
+        String architecture = android.os.Build.SUPPORTED_ABIS[0].contains("arm64") ? "aarch64" : "x64";
 
         String downloadUrl = OpenJDKDownloadLinks.getDownloadUrl(platform, architecture);
         if (downloadUrl == null) {
